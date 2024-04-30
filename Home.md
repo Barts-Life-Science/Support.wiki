@@ -2,5 +2,5 @@
 
 | Processes |
 |-----:|
-|Raising a Ticket |
+|[Creating an issue](https://github.com/Barts-Life-Science/Support/wiki/Creating-Issues) |
 
