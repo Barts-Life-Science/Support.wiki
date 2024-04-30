@@ -83,4 +83,4 @@ You can quickly create issues without leaving your project. When using a view th
 
 8. Optionally, if you want to create more issues, select **Create more** and the dialogue will reopen when you create your issue.
 
-Click **Create.**
+9. Click **Create.**
